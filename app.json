@@ -1,0 +1,64 @@
+{
+  "expo": {
+    "name": "Plant Disease Detector",
+    "slug": "plant-disease-detector",
+    "version": "1.0.0",
+    "assetBundlePatterns": [
+      "assets/**"
+    ],
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a3a2a"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.plantai.diseasedetector",
+      "infoPlist": {
+        "NSCameraUsageDescription": "We need camera access to photograph plant leaves for disease detection.",
+        "NSPhotoLibraryUsageDescription": "We need photo library access so you can select existing leaf photos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "package": "com.plantai.diseasedetector"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Plant Disease Detector to access your camera to photograph plant leaves."
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 26
+          },
+          "ios": {
+            "deploymentTarget": "15.1"
+          }
+        }
+      ],
+      "react-native-fast-tflite"
+    ],
+    "owner": "sashabasova",
+    "extra": {
+      "eas": {
+        "projectId": "4f5ed6fd-a5a8-42c2-af0a-3315efae9e4d"
+      }
+    }
+  }
+}
